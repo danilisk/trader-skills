@@ -1,0 +1,9 @@
+{
+  "name": "trader-skills",
+  "version": "0.1.0",
+  "description": "Three small skills for options and index traders: expected move, a one-page day plan, and a 0DTE pre-trade checklist. No market data, no signals.",
+  "author": { "name": "DugriLab", "url": "https://dugrilab.com" },
+  "homepage": "https://dugrilab.com/?utm_source=github&utm_medium=skill&utm_campaign=trader_skills",
+  "license": "MIT",
+  "keywords": ["trading", "options", "0dte", "expected-move", "day-plan", "spx"]
+}

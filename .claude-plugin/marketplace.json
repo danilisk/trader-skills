@@ -1,0 +1,11 @@
+{
+  "name": "dugrilab",
+  "owner": { "name": "DugriLab", "url": "https://dugrilab.com" },
+  "plugins": [
+    {
+      "name": "trader-skills",
+      "source": "./",
+      "description": "Expected move, day plan and 0DTE checklist skills for traders. No market data, no signals."
+    }
+  ]
+}
