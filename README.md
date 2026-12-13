@@ -15,7 +15,7 @@ give no signals.
 **Claude Code (plugin):**
 
 ```
-/plugin marketplace add dugrilab/trader-skills
+/plugin marketplace add danilisk/trader-skills
 /plugin install trader-skills@dugrilab
 ```
 
